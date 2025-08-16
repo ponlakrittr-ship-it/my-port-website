@@ -1,0 +1,158 @@
+HTML
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head >
+<body style="background-color:powderblue;">
+
+
+
+
+    <center class="radious "> 
+    <h1  >Calculater</h1>  
+    <div class="right-margin60"> 
+        <label>Input a:</label>
+        <input type="text" id="a"><br>
+
+            <div class="right-margin45">
+                <label for="" class="">Input operator:</label>
+                <input type="text" id="operator"><br>
+            </div>
+        
+
+        <label for="">Input b:</label>
+        <input type="number" id="b"><br>
+            </div>    
+        <button type="submit" onclick="result2()" >Calculate</button>
+
+    <h1 id="Answer" >Answer:</h1>
+    </center>
+        <script src="index.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+---------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+JAVA
+
+
+
+
+
+
+
+
+function result2(){
+    const titleTag = document.getElementById("Answer")
+        const a = document.getElementById("a")
+    const avalue = a.value
+                const operator = document.getElementById("operator")
+    const operatorvalue = operator.value
+            const b = document.getElementById("b")
+    const bvalue = b.value
+
+ 
+
+    if (operatorvalue=="+"){
+                 const ans = parseInt(a.value)+parseInt(b.value)
+                 titleTag.innerText = "Answer: "+ans
+} else if (operatorvalue=="-"){
+                   const ans = parseInt(a.value)-parseInt(b.value)
+                   titleTag.innerText = "Answer: "+ans
+} else if (operatorvalue=="*"){
+                const ans = parseInt(a.value)*parseInt(b.value)
+                titleTag.innerText = "Answer: "+ans
+}else if (operatorvalue=="/"){
+        const ans = parseInt(a.value)/parseInt(b.value)
+        titleTag.innerText = "Answer: "+ans
+}else if (operatorvalue=="%"){
+        const ans = parseInt(a.value)%parseInt(b.value)
+        titleTag.innerText = "Answer: "+ans
+
+} else {
+
+                 titleTag.innerText = "Answer: Error"
+}
+
+
+   
+    
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//console.log("Hellow world")
+//console.log(123)
+//console.log(1.23)
+//console.log(true)
+//console.log(false)
+//list = [1,2,3,true]
+//str = "SSSS"
+//console.log(list[3])
+
+
+//dct = {
+//"Test":"lol",
+//"age":5,
+//"height":123
+
+//}
+
+//console.log(dct["Test"])
+//console.log(dct["age"])
+//console.log(dct["height"])

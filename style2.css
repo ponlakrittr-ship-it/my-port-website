@@ -1,0 +1,32 @@
+.box{
+width: 100px;
+height: 100px;
+}
+
+.blue{
+    background-color: blue;
+}
+
+.aqua{
+    background-color: aqua;
+}
+
+.yellow{
+    background-color: yellow;
+}
+
+.container{
+    width: 100vw;
+    height: 50vh;
+    border: 2px solid black;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-around;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+    /*wd*/
+
+}
